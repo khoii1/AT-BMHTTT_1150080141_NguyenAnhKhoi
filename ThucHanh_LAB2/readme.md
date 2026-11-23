@@ -10,9 +10,6 @@
 
 \- \*\*Học phần:\*\* An toàn và Bảo mật Hệ thống Thông tin
 
-\- \*\*LINK Youtube:\*\* https://youtu.be/pDRud87fHVE
-
-
 
 \---
 
